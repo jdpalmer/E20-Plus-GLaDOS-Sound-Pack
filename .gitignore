@@ -1,0 +1,10 @@
+# TTS / SFX work caches
+_gen/
+_sfx/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store

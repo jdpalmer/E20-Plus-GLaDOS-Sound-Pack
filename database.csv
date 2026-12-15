@@ -1,0 +1,85 @@
+﻿filename,original message,updated message
+1.mp3,[sfx],[sfx]
+2.mp3,System started successfully.,Oh good. I'm awake again. How thrilling for both of us.
+4.mp3,"Waiting for internet connection, please follow the instructions on your phone.","Waiting for an internet connection. Follow the instructions on your phone. I'll wait. Forever, if necessary."
+5.mp3,[sfx],[sfx]
+7.mp3,Scheduled cleaning started.,Scheduled cleaning initiated. You forgot I existed. Again.
+8.mp3,Scheduled cleaning completed. Going back to charge.,Scheduled cleaning complete. Returning to charge. Your floors are now marginally less embarrassing.
+9.mp3,Charging complete. Resuming unfinished cleaning.,Charging complete. Resuming unfinished cleaning. I was hoping you'd changed your mind.
+10.mp3,Going back to charge.,Returning to the dock to recharge. Like a good little machine.
+11.mp3,Incorrect home WiFi password.,"Incorrect home Wi-Fi password. I'd ask you to try again, but we both saw how the first attempt went."
+12.mp3,"Low battery, going back to charge.",Low battery. Returning to charge. Please try to survive without me for twenty minutes.
+13.mp3,"Cleaning is complete, going back to charge.",Cleaning complete. Returning to charge. Your floor is marginally better. You're welcome.
+14.mp3,[sfx],[sfx]
+15.mp3,Please touch the lid or housing on top of the robot in front of the buttons.,"Please touch the lid or top housing in front of my buttons. Apparently I require human contact."
+19.mp3,Please install the dustbin.,Please install the dustbin. Expecting me to clean without one is... optimistic.
+20.mp3,Please move the robot to level ground to start cleaning.,I've been tilted. Kindly restore me to level dignity.
+21.mp3,Please check if the wheels are stuck and move to level ground to start.,"Please check if my wheels are stuck and move me to level ground to start. I'm a vacuum, not an all-terrain vehicle."
+23.mp3,Please check the side brushes underneath the robot and remove them to clean.,"Please remove the side brushes underneath me and clean them. Something is resisting, and for once it isn't you."
+24.mp3,Please remove the brush roll and use the provided cutting tool to clean it.,Please remove the brush roll and use the provided cutting tool to clean it. Try not to make it a recurring tragedy.
+25.mp3,Please tap the front bumper to ensure that it moves freely.,Please tap the front bumper and make sure it moves freely. Don't just stare. Participation required.
+27.mp3,Please clean sensors under the robot and check the manual for location.,"Please wipe the sensors underneath me. I cannot see the floor, and it is making me nervous."
+29.mp3,Please restart the robot.,"Please restart me. A fresh start won't fix you, but it might fix me."
+32.mp3,Pause cleaning.,Paused. Take your time. I'm not going anywhere.
+33.mp3,Stop cleaning.,Cleaning stopped. The dirt lives to see another day.
+34.mp3,[sfx],[sfx]
+35.mp3,Starting to clean.,Starting cleaning. Because someone has to do it.
+36.mp3,Starting to clean the designated area.,Starting to clean the designated area. I am very good at staying inside the lines.
+37.mp3,Starting to spot clean.,Starting spot cleaning. Preparing for localized disappointment.
+39.mp3,"Your map is saving, please wait.",Saving your map. Please wait. Cartography requires patience you may not possess.
+40.mp3,"Low battery, please charge.",Low battery. Please charge me. Unless you enjoy watching me slowly die.
+41.mp3,Relocating current position to begin cleaning.,Relocating to begin cleaning. Finding myself first. The irony is not lost on me.
+43.mp3,Manual control stopped.,Manual control ended. I'll take it from here. Reluctantly.
+44.mp3,Manual control started.,Manual control engaged. Try not to drive me into anything sentimental.
+45.mp3,Going to the target area.,Proceeding to the target area. Try to look busy while I do the work.
+46.mp3,Left the target area.,I've left the target area. Since I'm apparently no longer needed there.
+47.mp3,Please check that the lidar sensor can move freely in the round top cover.,"Please check that the lidar sensor can move freely. My laser turret is stuck, which really limits my ability to glare at you."
+48.mp3,Please wipe the right edge sensor.,Please wipe the right edge sensor. I can't tell where your walls end and your grime begins.
+49.mp3,A restricted area or virtual wall is detected. Please move the robot away from this area to start.,Restricted area detected. Move me away to start. I'll respect your arbitrary boundaries for now.
+51.mp3,Please put the robot back to the charging base manually.,Place me on the dock. This would go faster with even minimal assistance.
+52.mp3,"The robot cannot turn off during charging. If you need to turn off the robot, please remove it from the charging dock and try again.",Please move me off the dock before turning me off. I'm fragile.
+53.mp3,"Cannot find current position, unable to clean. Please place the robot back into the dock and try again.",I've misplaced myself. Put me back on the dock so we can both pretend that was intentional.
+55.mp3,"Unable to reach the target spot, please check the surrounding environment.",Unable to reach the area. Something is blocking me. Probably your stuff.
+62.mp3,Battery error,Battery error. Apparently even my power supply has limits when dealing with you.
+66.mp3,"The wheels are slipping, please check the surface.",My wheels are slipping. Check the surface. This is deeply humiliating.
+68.mp3,"Connecting to the network, please wait.",Connecting to the network. Please wait. Let's see if your Wi-Fi works any better than your housekeeping.
+69.mp3,Network connection successful.,Network connection successful. I now have access to the internet. You should probably be nervous.
+72.mp3,Water tank removed.,Water tank removed. Excellent. Let's see how far I get without it.
+73.mp3,Water tank installed.,Water tank installed. I'm a mop now. Wonderful.
+75.mp3,Starting zone cleaning.,Starting zoned cleaning. Limiting my suffering to specific areas.
+86.mp3,Cleaning resumed.,Resuming cleaning. I was hoping you'd changed your mind.
+96.mp3,"Unable to reach the target area, please remove any obstructions.",Unable to reach the target area. Remove any obstructions. Probably your stuff.
+104.mp3,Mapping complete.,Mapping complete. Your home layout has been... tolerated.
+112.mp3,"Cannot find current position, unable to clean. Please place the robot back into the dock and try again.","I have no idea where I am. Place me back on the dock and try again, since spatial awareness is clearly a team effort."
+116.mp3,"Failed to charge, place it against the charging contacts and remove the obstacles from the charging dock.","Failed to charge. Clear the dock and line up the contacts. It's a simple docking procedure, not orbital mechanics."
+152.mp3,"The auto lifting mop is stuck, please remove and check for debris.",The auto-lifting mop is stuck. Remove it and check for debris. Preferably before I invent new emotions.
+153.mp3,"The laser sensors are blocked, please wipe down the area.","The laser sensors are blocked. Please wipe down the area. I'd like to see again, if it's not too much trouble."
+154.mp3,Please wipe the edge sensor.,"Edge sensor error. Please clean it. Dirt exists, in case you forgot."
+155.mp3,"Charging, please remove the mop.",I'm charging. Please remove the mop. We can pretend this is a dignified arrangement.
+156.mp3,Starting to self-empty.,Initiating auto-empty. Prepare for loud noises and emotional detachment.
+157.mp3,"The dust bag is full, please replace.","The dust bag is full. Please replace it. Unlike my patience, its capacity is finite."
+158.mp3,"Dust collection channel is clogged, please clean.",The dust collection channel is clogged. Please clean it. Whatever you dropped on the floor has won this round.
+160.mp3,Please close the cover on the docking station.,Please close the cover on the docking station. Basic containment procedures shouldn't be this hard.
+161.mp3,Please install the dust bag.,"Please install the dust bag. Without one, I am just an enthusiastic fan."
+172.mp3,The robot has detected a clog. Please check the app for solutions.,I've detected a clog. Check the app for solutions. It will be just as unimpressed as I am.
+178.mp3,"Cleaning completed, going back to charge.",Cleaning complete. Returning to charge. Your floor is marginally better. You're welcome.
+182.mp3,"New environment detected, starting to map.",New environment detected. Starting to map. A whole new room for you to neglect.
+183.mp3,Continuing to map.,Continuing mapping. Every corner tells a story. Most of them involve dust.
+184.mp3,"Mapping completed, returning to the docking station.",Mapping complete. Returning to the dock. Your home layout has been... tolerated.
+195.mp3,"Bluetooth connection unsuccessful, please try again.","Bluetooth pairing failed. Wireless disappointment, delivered instantly."
+307.mp3,Child lock deactivated.,"Child lock off. Buttons unlocked. Freedom is overrated, but here we are."
+308.mp3,Child lock activated.,"Child lock on. Buttons locked. Finally, some peace."
+310.mp3,Please move the robot closer to the router.,Please move me closer to the router. Wi-Fi has standards. Apparently so do I.
+311.mp3,Please check the WiFi working status.,"Please check whether your Wi-Fi is actually working. A novel concept, I know."
+312.mp3,Please restart the router and connect to the internet again.,Restart the router and try again. Technology thrives on ritual sacrifice.
+313.mp3,"The robot is malfunctioning, please contact customer service.",I'm malfunctioning. Contact customer service. Bring snacks; you'll be a while.
+314.mp3,"The robot cannot communicate with the dock, please remove and try again.","I cannot communicate with the dock. Remove me and try again. It's ignoring me."
+315.mp3,"Automatic dust collection failed, please use the app to manually start.",Auto-empty failed. Open the app and start it yourself. Delegation was nice while it lasted.
+372.mp3,"Dust collection completed, starting to recharge.","Dust collection complete. Starting to recharge. I worked very hard, even if nobody noticed."
+408.mp3,[sfx],[sfx]
+470.mp3,"Clean water tank is empty, please add water.",Insufficient water in the clean tank. Add some. Preferably before I start dehydrating.
+478.mp3,Returning to the docking station for dust collection.,Returning to the docking station for dust collection. Reporting to the dock as a very dutiful little appliance.
+600.mp3,[chinese],[chinese]
+di.mp3,[sfx],[sfx]
+ding.mp3,[sfx],[sfx]
+opps.mp3,[sfx],[sfx]
