@@ -1,4 +1,4 @@
-# E20 Plus GLaDOS sound pack
+# E20 Plus GLaDOS Sound Pack
 
 This is a sarcastic GLaDOS voice pack for the Midea/Eureka E20 Plus. Every stock communication was rewritten into something dryer and meaner, then spoken with GLaDOS TTS. The leftover chimes and beeps are homemade Portal-ish tones, so the robot still sounds like one character when it is not talking. The finished MP3s are in `sound/` and should match the specifications of the original sounds.
 
